@@ -25,3 +25,6 @@ This project transforms a large Kaggle dataset of Olympics medal details into an
 
 * **Visualization:** Tableau Desktop / Tableau Public
 * **Data Source:** Large Excel/CSV file (Kaggle Dataset)
+
+<img width="1149" height="743" alt="image" src="https://github.com/user-attachments/assets/81329dd4-72b5-4503-a7d4-32f8577ff505" />
+
